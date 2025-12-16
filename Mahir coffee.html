@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Coffee Bliss</title>
+
+<style>
+/* ====== GLOBAL STYLES ====== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ====== NAVBAR ====== */
+header {
+  background-color: #3e2723;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+
+nav h1 {
+  font-size: 24px;
+  letter-spacing: 1px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a:hover {
+  color: #ffcc80;
+}
+
+/* ====== HERO SECTION ====== */
+.hero {
+  height: 90vh;
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+    url('https://images.unsplash.com/photo-1509042239860-f550ce710b93')
+    center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 20px;
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 18px;
+  max-width: 600px;
+  margin: auto;
+}
+
+/* ====== SECTIONS ====== */
+section {
+  padding: 60px 30px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #3e2723;
+}
+
+/* ====== MENU ====== */
+.menu {
+  background-color: #fff;
+}
+
+.menu-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.menu-card {
+  background: #f5f5f5;
+  padding: 25px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.menu-card span {
+  font-weight: bold;
+  color: #6d4c41;
+}
+
+/* ====== ABOUT ====== */
+.about {
+  background-color: #efebe9;
+  text-align: center;
+}
+
+.about p {
+  max-width: 800px;
+  margin: auto;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* ====== CONTACT ====== */
+.contact {
+  background-color: #fff;
+}
+
+.contact-info {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.contact-form button {
+  background-color: #3e2723;
+  color: #fff;
+  border: none;
+  padding: 12px 25px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.contact-form button:hover {
+  background-color: #5d4037;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <h1>Coffee Bliss</h1>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <h2>Fresh Coffee, Perfect Moments</h2>
+    <p>Experience the aroma of freshly brewed coffee made with love and passion.</p>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <h2 class="section-title">Our Menu</h2>
+  <div class="menu-items">
+    <div class="menu-card">
+      <h3>Espresso</h3>
+      <p>Rich and bold espresso</p>
+      <span>$3.00</span>
+    </div>
+    <div class="menu-card">
+      <h3>Cappuccino</h3>
+      <p>Steamed milk & foam</p>
+      <span>$4.50</span>
+    </div>
+    <div class="menu-card">
+      <h3>Latte</h3>
+      <p>Smooth and creamy</p>
+      <span>$4.00</span>
+    </div>
+    <div class="menu-card">
+      <h3>Mocha</h3>
+      <p>Chocolate coffee blend</p>
+      <span>$4.75</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <h2 class="section-title">About Us</h2>
+  <p>
+    This is <strong>Toufiquzzaman Mahir</strong>, the owner of this website.
+    <br><br>
+    I believe a good day always starts with a cup of coffee ☕.
+    At Coffee Bliss, our goal is to create a warm and welcoming place where
+    every cup brings comfort, energy, and happiness.
+  </p>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2 class="section-title">Contact Us</h2>
+
+  <div class="contact-info">
+    📞 Phone: <a href="tel:01778262388"><strong>01778262388</strong></a>
+  </div>
+
+  <form class="contact-form">
+    <input type="text" placeholder="Your Name" required />
+    <input type="email" placeholder="Your Email" required />
+    <textarea rows="5" placeholder="Your Message"></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+</section>
+
+</body>
+</html>
